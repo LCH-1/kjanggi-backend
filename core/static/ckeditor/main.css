@@ -1,0 +1,147 @@
+@import url("content.css");
+
+.ck-editor-container {
+  margin-top: 0.5rem;
+  font-size: 16px;
+}
+
+.ck-editor .ck-toolbar {
+  padding: 0.3rem 1rem !important;
+}
+
+.ck-powered-by-balloon,
+.ck-powered-by {
+  display: none !important;
+}
+
+.dark .ck-editor {
+  all: initial;
+}
+
+.dark .ck-editor .ck-splitbutton__arrow::after {
+  background: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+}
+
+.dark .ck-editor .ck-list-styles-list {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+}
+
+.dark .ck-editor .ck-dropdown__panel {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+}
+
+.dark .ck-editor .ck-dropdown__panel .ck-list__item .ck-button {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+}
+
+/* 툴바 */
+.dark .ck-editor .ck-toolbar__separator {
+  background-color: rgb(var(--color-base-700), var(--tw-border-opacity, 1)) !important;
+}
+
+.dark .ck-editor .ck-toolbar {
+  background-color: hsla(0, 0%, 100%, 0.02);
+  padding: 0.3rem 1rem !important;
+}
+
+.ck-editor .ck-toolbar {
+  padding: 0.3rem 1rem !important;
+}
+
+.dark .ck-editor .ck-toolbar * {
+  color: rgba(255, 255, 255, 0.7) !important;
+  fill: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* 버튼 스타일 */
+.dark .ck-editor .ck-toolbar>.ck-toolbar__items>.ck-dropdown>.ck-button,
+.dark .ck-editor .ck-toolbar>.ck-toolbar__items>.ck-dropdown>.ck-splitbutton>.ck-button,
+.dark .ck-editor .ck-toolbar>.ck-toolbar__items>.ck-button {
+  transition: all 0.2s linear !important;
+  background: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.dark .ck-editor .ck-toolbar>.ck-toolbar__items>.ck-dropdown>.ck-button:hover,
+.dark .ck-editor .ck-toolbar>.ck-toolbar__items>.ck-dropdown>.ck-splitbutton>.ck-button:hover,
+.dark .ck-editor .ck-toolbar>.ck-toolbar__items>.ck-button:hover {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+  color: rgb(var(--color-primary-600), var(--tw-text-opacity, 1)) !important;
+  fill: rgb(var(--color-primary-600), var(--tw-text-opacity, 1)) !important;
+}
+
+/* 드롭다운 패널 */
+.dark .ck-editor .ck-dropdown__panel {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+  border: 1px solid rgb(var(--color-primary-500), var(--tw-text-opacity, 1));
+}
+
+.dark .ck-editor .ck-dropdown__panel .ck-list__item .ck-button {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+}
+
+/* 리스트 스타일 */
+.dark .ck-list {
+  background: transparent;
+  margin-left: 0 !important;
+}
+
+/* 버튼 포커스 */
+.dark .ck-list .ck-button:focus,
+.dark .ck-button:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* 텍스트 버튼 */
+.dark .ck-list .ck-button.ck-button_with-text {
+  border: 1px solid transparent !important;
+}
+
+.dark .ck-editor .ck-toolbar .ck-button:hover {
+  background-color: rgb(var(--color-base-700), var(--tw-border-opacity, 1)) !important;
+}
+
+.dark .ck-editor .ck-toolbar .ck-button.ck-on {
+  background-color: rgb(var(--color-base-700), var(--tw-border-opacity, 1)) !important;
+}
+
+.dark .ck-color-selector .ck-button:hover {
+  background-color: rgb(var(--color-base-700), var(--tw-border-opacity, 1)) !important;
+}
+
+.dark .ck-editor .ck-sticky-panel__content {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+
+  border-radius: 6px 6px 0 0 !important;
+}
+
+.dark .ck-powered-by-balloon,
+.dark .ck-powered-by {
+  display: none !important;
+}
+
+/* 컨텐츠 */
+.dark .ck-editor .ck-content {
+  background-color: rgb(var(--color-base-900), var(--tw-bg-opacity, 1)) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.dark .ck-content pre {
+  background: rgb(var(--color-base-900), var(--tw-bg-opacity, 1));
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  color: rgba(255, 255, 255, 0.7);
+  direction: ltr;
+  font-style: normal;
+  min-width: 200px;
+  padding: 1em;
+  tab-size: 4;
+  text-align: left;
+  white-space: pre-wrap;
+}
+
+.dark .ck-content blockquote {
+  border-left: 5px solid rgb(var(--color-primary-500), var(--tw-text-opacity, 1));
+}

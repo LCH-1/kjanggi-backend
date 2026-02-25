@@ -1,0 +1,9 @@
+.git
+.vscode
+._github
+.github
+media
+venv
+log
+*.log
+*.sqlite3

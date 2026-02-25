@@ -1,0 +1,27 @@
+.admin-readonly-pre {
+  white-space: pre-wrap;
+  margin: 0;
+  font: inherit;
+}
+
+.admin-filefield-image-preview {
+  margin-top: 8px;
+}
+
+.admin-filefield-image-preview img {
+  display: block;
+  object-fit: contain;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.admin-filefield-image-preview--inline img {
+  max-width: 160px;
+  max-height: 160px;
+}
+
+.admin-filefield-image-preview--main img {
+  max-width: 500px;
+  max-height: 500px;
+}
